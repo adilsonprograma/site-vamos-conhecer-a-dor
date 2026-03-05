@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Artrite Reumatoide",
+    "summary": "Doenca autoimune inflamatoria que afeta principalmente as articulacoes, podendo causar dor, rigidez e deformidades se nao tratada.",
+    "commonSymptoms": ["Dor articular", "Rigidez matinal", "Inchaco", "Fadiga"]
+  },
+  {
+    "name": "Lupus Eritematoso Sistemico",
+    "summary": "Doenca autoimune sistemica com periodos de atividade e remissao, podendo atingir pele, rins, articulacoes e outros orgaos.",
+    "commonSymptoms": ["Dor nas articulacoes", "Lesoes de pele", "Cansaco", "Febre baixa"]
+  },
+  {
+    "name": "Gota",
+    "summary": "Condicao causada pelo excesso de acido urico, com crises agudas de dor intensa e inflamacao articular, principalmente no pe.",
+    "commonSymptoms": ["Dor intensa repentina", "Vermelhidao", "Calor local", "Inchaco"]
+  },
+  {
+    "name": "Artrite Psoriasica",
+    "summary": "Tipo de artrite associada a psoriase, com inflamacao articular e possiveis alteracoes em pele e unhas.",
+    "commonSymptoms": ["Dor articular", "Rigidez", "Dactilite", "Lesoes de pele"]
+  },
+  {
+    "name": "Sindrome de Sjogren",
+    "summary": "Doenca autoimune que ataca glandulas produtoras de lagrimas e saliva, podendo tambem afetar articulacoes e outros tecidos.",
+    "commonSymptoms": ["Olhos secos", "Boca seca", "Dor articular", "Fadiga"]
+  },
+  {
+    "name": "Esclerose Sistemica",
+    "summary": "Doenca autoimune rara com espessamento da pele e possivel comprometimento de vasos sanguineos e orgaos internos.",
+    "commonSymptoms": ["Fenomeno de Raynaud", "Pele endurecida", "Dor articular", "Refluxo"]
+  }
+]
